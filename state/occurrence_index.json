@@ -22,7 +22,6 @@
   "https://www.youtube.com/shorts/ZDbTr7ZOXcM": "2026-09-13",
   "https://www.youtube.com/shorts/_HFe9SwBdAI": "2026-09-07",
   "https://www.youtube.com/watch?v=1aEGdpKRuXs": "2026-10-30",
-  "https://www.youtube.com/watch?v=2vzISGbMNZI": "2026-09-04",
   "https://www.youtube.com/watch?v=5bukkdsWStQ": "2026-10-11",
   "https://www.youtube.com/watch?v=5pLpWFf_8ZI": "2026-10-26",
   "https://www.youtube.com/watch?v=9M1wE3Ei25s": "2026-10-20",
@@ -41,9 +40,9 @@
   "https://www.youtube.com/watch?v=hEOaJzWkfkw": "2026-10-24",
   "https://www.youtube.com/watch?v=iK04UUp70w4": "2026-11-25",
   "https://www.youtube.com/watch?v=nzb7_umIwXA": "2026-12-01",
-  "https://www.youtube.com/watch?v=o-9nAoagQ-g": "2026-09-05",
   "https://www.youtube.com/watch?v=oG8Q1Gdyr2E": "2026-09-26",
   "https://www.youtube.com/watch?v=rwSAsdglxfU": "2026-09-23",
+  "https://www.youtube.com/watch?v=wJO4DSqifqo": "2026-12-05",
   "https://www.youtube.com/watch?v=wcCK7k0FuFg": "2026-11-15",
   "https://www.youtube.com/watch?v=yHUfF3OdK3I": "2026-10-02"
  },
@@ -29035,7 +29034,7 @@
   },
   "ga.erl.mineraloccurrenceview.627981": {
    "first_seen": "2026-08-05",
-   "hash": "f7c4be6f279d59f6",
+   "hash": "bec5c77a4f5714cc",
    "seeded": true
   },
   "ga.erl.mineraloccurrenceview.627982": {
@@ -177220,7 +177219,7 @@
   },
   "gswa.S0236335": {
    "first_seen": "2026-11-11",
-   "hash": "bfe0a210110bb19a",
+   "hash": "9be765121375f5b4",
    "seeded": true
   },
   "gswa.S0236338": {
@@ -183075,7 +183074,7 @@
   },
   "gswa.S0243250": {
    "first_seen": "2026-11-11",
-   "hash": "81e1cc06dbf5f0b6",
+   "hash": "d907ca83e2afb523",
    "seeded": true
   },
   "gswa.S0243251": {
@@ -183395,12 +183394,12 @@
   },
   "gswa.S0243665": {
    "first_seen": "2026-11-11",
-   "hash": "ae6106a8d7d19854",
+   "hash": "5ae9beb4017ea257",
    "seeded": true
   },
   "gswa.S0243666": {
    "first_seen": "2026-11-11",
-   "hash": "0fa94f394058ee97",
+   "hash": "e87556fa84dfaf13",
    "seeded": true
   },
   "gswa.S0243668": {
@@ -184840,7 +184839,7 @@
   },
   "gswa.S0246938": {
    "first_seen": "2026-11-11",
-   "hash": "58bb9d7619d62944",
+   "hash": "7af710f240081b88",
    "seeded": true
   },
   "gswa.S0246939": {
@@ -185010,7 +185009,7 @@
   },
   "gswa.S0247122": {
    "first_seen": "2026-11-11",
-   "hash": "7595d740bbd22489",
+   "hash": "1d663bd6db615d2a",
    "seeded": true
   },
   "gswa.S0247123": {
@@ -185446,6 +185445,16 @@
   "gswa.S0247477": {
    "first_seen": "2026-12-01",
    "hash": "093deaae682b0f13",
+   "seeded": false
+  },
+  "gswa.S0247480": {
+   "first_seen": "2026-12-05",
+   "hash": "61165f7d86dcc112",
+   "seeded": false
+  },
+  "gswa.S0247481": {
+   "first_seen": "2026-12-05",
+   "hash": "10ee628ae0c87840",
    "seeded": false
   }
  },
