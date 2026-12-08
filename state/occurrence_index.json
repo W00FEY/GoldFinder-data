@@ -7,6 +7,7 @@
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xSE45YjRiaTB2YzQ3b1ZzYWpGYTlPNTJEaDBRNERicnhqbXg3V2lPRk83aW9OdXlsMzhqU1VmZW9aM3hvTFFjaERrU2NyME5aNDZBTjVLMGtBMEhGQ1hoOHdmdkVRQ3JqM281LVgxUDQxaWEzMjhHY09mckt2Y1E?oc=5": "2026-10-28",
   "https://news.google.com/rss/articles/CBMigAFBVV95cUxNak5tWmU5UzFuSzJPR0g2U1htLWNpWnhNSTNOOTAzbHZxcmNpTUNIbGRlY09oWHllLXN1TUtSTHk5aHFQaEtrQzgzSndoaXZNdTVQUkRYRGxNVzlvbk1JLUs3NU8xWXVaaW1TMFpVM0sxamN4U0hxSnlBd3RSbm1vVg?oc=5": "2026-11-26",
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPREVwb3BzVVYyUldTTmNnWUFfVjhFVTVBbWxld3dNSXliaFgzd093aDJBTFNYVG9LYmt2TTBtaVZVMmlCZWQwa0lMTEFNZTJhWTJha2tXMVUta2sycnNRRU1hUTQ5MUtsVXR2cm1pZ1FtU1l0Mjg1RnhtWHBnVV84SHpDVlpCOFJE?oc=5": "2026-10-27",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaWZJdjRaaGRkeDNDZmNKSGZndmcyOEZMZDFzckxiTmZLdW5fVEk3UERmODhkb3JWcDJIODZTbEdGMUdQb0JiQWM2R05QNUducGhjVTROOWVldDlfS1RkcDRwcHpPMDlLQnhoUkRLYWs0Ulk2ei1uVVFId1hRSXM5NVJXQWJTMGRyZ1E?oc=5": "2026-12-08",
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxQekttbkJJZmlqOXpkQ2JNdmc1RXhKOWJ3cUpjVW5fVzlUREE4V29Zd0FiV2lsN0tBNVEtb2t1QWE3OGlpRHBCT21IZVZpMXFEZUdmbVJlZ05xaU5vS0hIQzJtX2UtV0d3c19tTktRNFd6Z3p2Z1V0VEtzXzdYRUNFWHNMUXlQOExTcHc?oc=5": "2026-10-26",
   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdmtLMURBQU9CbFFPMlpLcFZrbktCajNNTm5xYXdvTVR4Q3IzNXNVMlNSQ1d0cmpfU0ZJYVpCUGlLb0RZMVJscU8yMnlZalg1QzROdWJURHJvOFMzdHd5RXhHYWxMZFJCOEUwTVliTkJMSUpwT0NOQlEwZDcwS290T3ozd3J3bFpKYWZB?oc=5": "2026-11-25",
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlFLUlJ6Ync5cHZULXd3T0hydW5reDJ0VllCWFZfc1BfVVNVaFdyMEVhNDVpMTdab3BCeFNjVktRMHRhRHQ5Qmtjd2hBTFRtSWpoREcycFBmbk5VSGNxNTRXaER4WVppSFc4MUplY2h1WUp2a1dVaTllTFVIUlVESXgzS0NFODZ3ZFI4bQ?oc=5": "2026-11-25",
@@ -2080,6 +2081,11 @@
   "ga.erl.mineraloccurrenceview.1139644": {
    "first_seen": "2026-11-17",
    "hash": "8466b9f674e665f3",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139885": {
+   "first_seen": "2026-12-08",
+   "hash": "c45e07f8b2a4bbfc",
    "seeded": false
   },
   "ga.erl.mineraloccurrenceview.333286": {
