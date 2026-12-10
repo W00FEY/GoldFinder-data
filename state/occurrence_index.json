@@ -31,11 +31,9 @@
   "https://www.youtube.com/watch?v=Gkz9igRKbn8": "2026-09-19",
   "https://www.youtube.com/watch?v=HjsFGKDez5g": "2026-12-07",
   "https://www.youtube.com/watch?v=LMCO-cPuoYY": "2026-11-14",
-  "https://www.youtube.com/watch?v=NY5Dt47kl-c": "2026-09-11",
   "https://www.youtube.com/watch?v=OECPEhlUapc": "2026-11-22",
   "https://www.youtube.com/watch?v=UW7j5tGHBkU": "2026-09-23",
   "https://www.youtube.com/watch?v=YBXEh8cxsv4": "2026-10-31",
-  "https://www.youtube.com/watch?v=eKQEV2rb1bc": "2026-09-11",
   "https://www.youtube.com/watch?v=fHai2NL-5ic": "2026-11-28",
   "https://www.youtube.com/watch?v=gHA7OHolcQU": "2026-11-21",
   "https://www.youtube.com/watch?v=hEOaJzWkfkw": "2026-10-24",
@@ -2216,6 +2214,76 @@
   "ga.erl.mineraloccurrenceview.1139913": {
    "first_seen": "2026-12-09",
    "hash": "9b63823579f42ec7",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139914": {
+   "first_seen": "2026-12-10",
+   "hash": "397a7bc4ac040c01",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139915": {
+   "first_seen": "2026-12-10",
+   "hash": "1be7f5b3e86acf0a",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139916": {
+   "first_seen": "2026-12-10",
+   "hash": "ebcc20c87c3e3c2e",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139917": {
+   "first_seen": "2026-12-10",
+   "hash": "a18d2f2799740e4b",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139918": {
+   "first_seen": "2026-12-10",
+   "hash": "492063cdbe9abfd4",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139919": {
+   "first_seen": "2026-12-10",
+   "hash": "b295ac4ea202e511",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139920": {
+   "first_seen": "2026-12-10",
+   "hash": "560ea66617678fc2",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139921": {
+   "first_seen": "2026-12-10",
+   "hash": "91e0b06eedbdd2ff",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139922": {
+   "first_seen": "2026-12-10",
+   "hash": "3e8b793033b79a43",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139923": {
+   "first_seen": "2026-12-10",
+   "hash": "a3a91bd9fb6ec1c4",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139924": {
+   "first_seen": "2026-12-10",
+   "hash": "4234696ad92bc718",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139925": {
+   "first_seen": "2026-12-10",
+   "hash": "f313359b36f976b4",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139926": {
+   "first_seen": "2026-12-10",
+   "hash": "d50d30d32072930d",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139927": {
+   "first_seen": "2026-12-10",
+   "hash": "c81e470df5af794c",
    "seeded": false
   },
   "ga.erl.mineraloccurrenceview.333286": {
@@ -7745,7 +7813,7 @@
   },
   "ga.erl.mineraloccurrenceview.335681": {
    "first_seen": "2026-08-05",
-   "hash": "e0b8458d15014223",
+   "hash": "80854509c1465c98",
    "seeded": true
   },
   "ga.erl.mineraloccurrenceview.335682": {
@@ -12885,7 +12953,7 @@
   },
   "ga.erl.mineraloccurrenceview.339642": {
    "first_seen": "2026-08-05",
-   "hash": "05ec72fabe15b4d8",
+   "hash": "0c6b4351be493c19",
    "seeded": true
   },
   "ga.erl.mineraloccurrenceview.339643": {
@@ -14880,7 +14948,7 @@
   },
   "ga.erl.mineraloccurrenceview.340771": {
    "first_seen": "2026-08-05",
-   "hash": "f9a92aa2ffea9213",
+   "hash": "f996efe94967a2cf",
    "seeded": true
   },
   "ga.erl.mineraloccurrenceview.340772": {
@@ -25270,7 +25338,7 @@
   },
   "ga.erl.mineraloccurrenceview.569360": {
    "first_seen": "2026-08-05",
-   "hash": "e3661a163b72371a",
+   "hash": "9b514f9acc4695be",
    "seeded": true
   },
   "ga.erl.mineraloccurrenceview.569375": {
@@ -30025,7 +30093,7 @@
   },
   "ga.erl.mineraloccurrenceview.644989": {
    "first_seen": "2026-08-05",
-   "hash": "0deabaa8d90ea56b",
+   "hash": "58601f930a7133a1",
    "seeded": true
   },
   "ga.erl.mineraloccurrenceview.644990": {
@@ -31585,12 +31653,12 @@
   },
   "ga.erl.mineraloccurrenceview.860522": {
    "first_seen": "2026-08-05",
-   "hash": "a95e86bfa86d1067",
+   "hash": "da2f205885cd0b93",
    "seeded": true
   },
   "ga.erl.mineraloccurrenceview.860523": {
    "first_seen": "2026-08-05",
-   "hash": "d1da2353a3a3b03c",
+   "hash": "c1995b198c5167f1",
    "seeded": true
   },
   "ga.erl.mineraloccurrenceview.860626": {
