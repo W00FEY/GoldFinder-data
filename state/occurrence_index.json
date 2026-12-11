@@ -2286,6 +2286,66 @@
    "hash": "c81e470df5af794c",
    "seeded": false
   },
+  "ga.erl.mineraloccurrenceview.1139928": {
+   "first_seen": "2026-12-11",
+   "hash": "30ec277cb3dfa46f",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139929": {
+   "first_seen": "2026-12-11",
+   "hash": "31031fac946a0a4c",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139930": {
+   "first_seen": "2026-12-11",
+   "hash": "76e0bbc34491b496",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139931": {
+   "first_seen": "2026-12-11",
+   "hash": "9e7fe9afa946ddee",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139932": {
+   "first_seen": "2026-12-11",
+   "hash": "b7236545643b2865",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139933": {
+   "first_seen": "2026-12-11",
+   "hash": "237f5b7f52da90ab",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139934": {
+   "first_seen": "2026-12-11",
+   "hash": "3dbb8550a424c65a",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139937": {
+   "first_seen": "2026-12-11",
+   "hash": "4526a0b73a9f9c64",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139938": {
+   "first_seen": "2026-12-11",
+   "hash": "6c464d90bc9a79ba",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139939": {
+   "first_seen": "2026-12-11",
+   "hash": "42aca76975023aaf",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139940": {
+   "first_seen": "2026-12-11",
+   "hash": "0324e24a5ccef420",
+   "seeded": false
+  },
+  "ga.erl.mineraloccurrenceview.1139941": {
+   "first_seen": "2026-12-11",
+   "hash": "a4df3a30130904c7",
+   "seeded": false
+  },
   "ga.erl.mineraloccurrenceview.333286": {
    "first_seen": "2026-08-05",
    "hash": "99d2c6bfb52de759",
@@ -18718,12 +18778,12 @@
   },
   "ga.erl.mineraloccurrenceview.364194": {
    "first_seen": "2026-08-05",
-   "hash": "c77c17730a2813e9",
+   "hash": "86310eb4b29b41a2",
    "seeded": true
   },
   "ga.erl.mineraloccurrenceview.364195": {
    "first_seen": "2026-08-05",
-   "hash": "4a5cd49427fbe137",
+   "hash": "c7408de0866a8ce3",
    "seeded": true
   },
   "ga.erl.mineraloccurrenceview.364196": {
@@ -21278,12 +21338,12 @@
   },
   "ga.erl.mineraloccurrenceview.515728": {
    "first_seen": "2026-08-05",
-   "hash": "607531fe0b9e03fc",
+   "hash": "7a2515091df1554e",
    "seeded": true
   },
   "ga.erl.mineraloccurrenceview.515729": {
    "first_seen": "2026-08-05",
-   "hash": "2623fd5b7f7ec63e",
+   "hash": "3b22f71de695b72f",
    "seeded": true
   },
   "ga.erl.mineraloccurrenceview.516402": {
@@ -24728,12 +24788,12 @@
   },
   "ga.erl.mineraloccurrenceview.560296": {
    "first_seen": "2026-08-05",
-   "hash": "08dc1e19e2523d03",
+   "hash": "3d0c1393ff862ab4",
    "seeded": true
   },
   "ga.erl.mineraloccurrenceview.560297": {
    "first_seen": "2026-08-05",
-   "hash": "96619d6992b86ed5",
+   "hash": "4f20bf92ed7df252",
    "seeded": true
   },
   "ga.erl.mineraloccurrenceview.560298": {
@@ -29463,12 +29523,12 @@
   },
   "ga.erl.mineraloccurrenceview.636760": {
    "first_seen": "2026-08-05",
-   "hash": "18110f25e10a838d",
+   "hash": "a90fdbb209b47d2d",
    "seeded": true
   },
   "ga.erl.mineraloccurrenceview.636761": {
    "first_seen": "2026-08-05",
-   "hash": "f661dc0f88ccf438",
+   "hash": "ff00b94507e0c653",
    "seeded": true
   },
   "ga.erl.mineraloccurrenceview.636772": {
@@ -31653,12 +31713,12 @@
   },
   "ga.erl.mineraloccurrenceview.860522": {
    "first_seen": "2026-08-05",
-   "hash": "da2f205885cd0b93",
+   "hash": "55f8207615248f3e",
    "seeded": true
   },
   "ga.erl.mineraloccurrenceview.860523": {
    "first_seen": "2026-08-05",
-   "hash": "c1995b198c5167f1",
+   "hash": "90e9e305a7fb5524",
    "seeded": true
   },
   "ga.erl.mineraloccurrenceview.860626": {
@@ -33768,7 +33828,7 @@
   },
   "ga.erl.mineraloccurrenceview.925110": {
    "first_seen": "2026-08-05",
-   "hash": "1654e2a1762bb277",
+   "hash": "b11d99635448205c",
    "seeded": true
   },
   "ga.erl.mineraloccurrenceview.925111": {
@@ -156811,6 +156871,11 @@
    "hash": "a003f6679bbc32ab",
    "seeded": true
   },
+  "gswa.S0014383": {
+   "first_seen": "2026-12-11",
+   "hash": "48d511d25cf8c5af",
+   "seeded": false
+  },
   "gswa.S0014384": {
    "first_seen": "2026-11-11",
    "hash": "326b2b3822ea8c29",
@@ -161638,7 +161703,7 @@
   },
   "gswa.S0023796": {
    "first_seen": "2026-11-11",
-   "hash": "48d27c865f1c12d6",
+   "hash": "fd8b8d28258ce4b0",
    "seeded": true
   },
   "gswa.S0023803": {
