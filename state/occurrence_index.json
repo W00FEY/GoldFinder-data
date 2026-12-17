@@ -2572,6 +2572,11 @@
    "hash": "a41841289674fde0",
    "seeded": false
   },
+  "ga.erl.mineraloccurrenceview.1139959": {
+   "first_seen": "2026-12-17",
+   "hash": "6bbcde557379300a",
+   "seeded": false
+  },
   "ga.erl.mineraloccurrenceview.333286": {
    "first_seen": "2026-08-05",
    "hash": "99d2c6bfb52de759",
@@ -164029,7 +164034,7 @@
   },
   "gswa.S0025482": {
    "first_seen": "2026-11-11",
-   "hash": "9e5bea3b7be0b0f4",
+   "hash": "1a7c789b485a8c8d",
    "seeded": true
   },
   "gswa.S0025483": {
@@ -169314,7 +169319,7 @@
   },
   "gswa.S0032973": {
    "first_seen": "2026-11-11",
-   "hash": "6d00983fa1d91939",
+   "hash": "827ce882f8da9401",
    "seeded": true
   },
   "gswa.S0032974": {
